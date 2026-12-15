@@ -29,8 +29,7 @@
 
   | Also built | |
   |---|---|
-  | **Encrypted File Sharing** | Encryption happens in the browser; group keys rotate when members join or leave ·
-  `Spring Boot` `Next.js` `PostgreSQL` |
+  | **Encrypted File Sharing** | Encryption happens in the browser; group keys rotate when members join or leave · `Spring Boot` `Next.js` `PostgreSQL` |
   | **Helsinki Transit Routing** | A* vs Dijkstra on a 50k-node OpenStreetMap graph; A* won by 15% · `Java` `MySQL` |
 
   ### Tech I work with
