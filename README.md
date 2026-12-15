@@ -1,18 +1,12 @@
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=A
-  lexandru%20Paduraru&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Maastricht&descA
-  lignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Alexandru%20Paduraru&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Maastricht&descAlignY=58&descSize=16" width="100%"/>
 
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=58A6FF&center=true&vCen
-  ter=true&width=520&lines=I+automate+the+boring+stuff;C%23+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Java;CS+student+%40+M
-  aastricht+University" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=I+automate+the+boring+stuff;C%23+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Java;CS+student+%40+Maastricht+University" alt="Typing intro"/>
   </p>
 
   <p align="center">
-    <a href="https://www.linkedin.com/in/alexandru-paduraru-644a88255"><img 
-  src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-    <a href="mailto:apaduraru690@gmail.com"><img 
-  src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+    <a href="https://www.linkedin.com/in/alexandru-paduraru-644a88255"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="mailto:apaduraru690@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   </p>
 
   ---
@@ -29,12 +23,8 @@
   ### Projects
 
   <p align="center">
-    <a href="https://github.com/PrimeCodeWhisperer/managemate"><img 
-  src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=managemate&theme=transparent&h
-  ide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
-    <a href="https://github.com/PrimeCodeWhisperer/habitquest-native"><img 
-  src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=habitquest-native&theme=transp
-  arent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
+    <a href="https://github.com/PrimeCodeWhisperer/managemate"><img src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=managemate&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
+    <a href="https://github.com/PrimeCodeWhisperer/habitquest-native"><img src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=habitquest-native&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
   </p>
 
   | Also built | |
@@ -46,18 +36,14 @@
   ### Tech I work with
 
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=ts,js,cs,dotnet,py,java,react,nextjs,nodejs,django,supabase,postgres,mysql,
-  docker,git&perline=8"/>
+    <img src="https://skillicons.dev/icons?i=ts,js,cs,dotnet,py,java,react,nextjs,nodejs,django,supabase,postgres,mysql,docker,git&perline=8"/>
   </p>
 
   ### Contributions
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" 
-  srcset="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake-dark.svg"/>
-    <img alt="contribution snake" 
-  src="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake-dark.svg"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake.svg"/>
   </picture>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" 
-  width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
