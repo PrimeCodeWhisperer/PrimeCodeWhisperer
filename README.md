@@ -1,55 +1,63 @@
-# PrimeCodeWhisperer
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=A
+  lexandru%20Paduraru&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20Maastricht&descA
+  lignY=58&descSize=16" width="100%"/>
 
-<p align="center">
-  <a href="#about">About</a> •
-  <a href="#skills">Skills</a> •
-  <a href="#projects">Projects</a> •
-  <a href="#contact">Contact</a> •
-</p>
+  <p align="center">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1200&color=58A6FF&center=true&vCen
+  ter=true&width=520&lines=I+automate+the+boring+stuff;C%23+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Java;CS+student+%40+M
+  aastricht+University" alt="Typing intro"/>
+  </p>
 
----
+  <p align="center">
+    <a href="https://www.linkedin.com/in/alexandru-paduraru-644a88255"><img 
+  src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="mailto:apaduraru690@gmail.com"><img 
+  src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  </p>
 
-## About
+  ---
 
-**"Hello World!"**
+  ### About me
 
-Welcome to my GitHub profile! I am Alex, a Full-Stack Developer currently studying Computer Science at Maastricht University.
+  - 🔧 **Now:** Automation Solutions Developer at Maastricht University, building Node-RED workflows, MQTT/REST
+  integrations and scripts that take repetitive work off staff
+  - 💼 **Before:** Django + Next.js at **DocScout** (startup) · CAD/CAM features in C#/.NET at **VisualCADCAM** (Italy)
+  - 🎓 BSc Computer Science @ Maastricht University, graduating 2027
+  - 🌍 Italian, Romanian, English: I'll debug with you in any of them
+  - 📫 Open to internships and graduate roles
 
-## Skills
+  ### Projects
 
-- JavaScript
-- Typescript
-- HTML/CSS
-- Python
-- Java
-- MongoDB
-- MySQL
-- SQLite
-- Docker
-- Node.js
-- Flutter
-- Next.js
-- React
-- React Native
+  <p align="center">
+    <a href="https://github.com/PrimeCodeWhisperer/managemate"><img 
+  src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=managemate&theme=transparent&h
+  ide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
+    <a href="https://github.com/PrimeCodeWhisperer/habitquest-native"><img 
+  src="https://github-stats-extended.vercel.app/api/pin/?username=PrimeCodeWhisperer&repo=habitquest-native&theme=transp
+  arent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e"/></a>
+  </p>
 
-My passion for technology and coding is always evolving, and I love to explore new technologies and frameworks in the field. I enjoy working on web development and app development. If you have any projects or collaborations in mind feel free to connect with me.
+  | Also built | |
+  |---|---|
+  | **Encrypted File Sharing** | Encryption happens in the browser; group keys rotate when members join or leave ·
+  `Spring Boot` `Next.js` `PostgreSQL` |
+  | **Helsinki Transit Routing** | A* vs Dijkstra on a 50k-node OpenStreetMap graph; A* won by 15% · `Java` `MySQL` |
 
-<div>
-<a href="https://github-stats-extended.vercel.app/api?username=PrimeCodeWhisperer">
+  ### Tech I work with
+
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=ts,js,cs,dotnet,py,java,react,nextjs,nodejs,django,supabase,postgres,mysql,
+  docker,git&perline=8"/>
+  </p>
+
+  ### Contributions
+
   <picture>
-    <source
-      srcset="https://github-stats-extended.vercel.app/api?username=PrimeCodeWhisperer&theme=dark_github"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img src="https://github-stats-extended.vercel.app/api?username=PrimeCodeWhisperer&theme=light_github" />
+    <source media="(prefers-color-scheme: dark)" 
+  srcset="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake-dark.svg"/>
+    <img alt="contribution snake" 
+  src="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake.svg"/>
   </picture>
-</a>
-</div>
 
-## Contact
-
-Let's build connections and foster collaborations! Feel free to reach out to me:
-
-- Email: [apaduraru690@gmail.com](mailto:apaduraru690@gmail.com)
-- LinkedIn: [Alexandru Paduraru](https://www.linkedin.com/in/alexandru-paduraru-644a88255)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" 
+  width="100%"/>
