@@ -18,7 +18,6 @@
   - 💼 **Before:** Django + Next.js at **DocScout** (startup) · CAD/CAM features in C#/.NET at **VisualCADCAM** (Italy)
   - 🎓 BSc Computer Science @ Maastricht University, graduating 2027
   - 🌍 Italian, Romanian, English: I'll debug with you in any of them
-  - 📫 Open to internships and graduate roles
 
   ### Projects
 
