@@ -42,8 +42,9 @@
   ### Contributions
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake-dark.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake-dark.svg?v=2"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/PrimeCodeWhisperer/PrimeCodeWhisperer/output/github-snake.svg?v=2"/>
   </picture>
+
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" width="100%"/>
